@@ -1,0 +1,120 @@
+﻿
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_name
+  - ask_education
+  - ask_skills
+  - ask_programming_languages
+  - ask_data_analytics_tools
+  - ask_machine_learning
+  - ask_web_development
+  - ask_experience
+  - ask_willowy_experience
+  - ask_rgc_experience
+  - ask_techolas_experience
+  - ask_yuva_intern_experience
+  - ask_projects
+  - ask_customer_churn
+  - ask_apple_defect
+  - ask_animal_extinction
+  - ask_call_centre
+  - ask_diversity_inclusion
+  - ask_portfolio
+  - ask_chatbot_details
+  - ask_contact
+  - ask_email
+  - ask_linkedin
+  - ask_github
+  - ask_resume
+  - bot_challenge
+
+responses:
+  utter_greet:
+    - text: "Hello! ðŸ‘‹ Welcome to Aleena's portfolio. I'm her virtual assistant. What would you like to know about her?"
+
+  utter_goodbye:
+    - text: "Thank you for visiting Aleena's portfolio! Have a great day."
+
+  utter_ask_name:
+    - text: "Aleena K.V. is a BCA graduate with a background in Data Science and AI. She is interested in MIS reporting, data analytics, and business intelligence. Would you like to know more about her education, skills, or work experience?"
+  utter_ask_education:
+    - text: "Aleena completed her BCA from Bharathiar University, Coimbatore (2017â€“2020). She also completed professional training in Data Science and AI at Techolas Technology Pvt. Ltd."
+
+  utter_ask_skills:
+    - text: "Aleena's skills include Excel, Power BI, SQL, MySQL, Python, Pandas, NumPy, Machine Learning, and NLP. She is also learning PHP and Laravel."
+
+  utter_ask_programming_languages:
+    - text: "Aleena has knowledge of Python and SQL. She also has experience with MySQL."
+
+  utter_ask_data_analytics_tools:
+    - text: "Aleena works with Excel, Power BI, SQL, MySQL, Pandas and NumPy for data analysis and reporting."
+
+  utter_ask_machine_learning:
+    - text: "Aleena has a background in Machine Learning and Natural Language Processing (NLP), along with experience in AI-related projects."
+
+  utter_ask_web_development:
+    - text: "Aleena is learning PHP and Laravel for full-stack web development. She is currently developing her personal portfolio using Laravel."
+
+  utter_ask_experience:
+    - text: "Aleena has experience as a Python Developer at Willowy Solutions, Junior AI Developer at RGC Dynamics, and Data Scientist Trainee at Techolas Technology. She also completed a Business Analyst Internship through Yuva Intern by Henry Harvin. Would you like to explore any of her professional experiences in detail?"
+
+  utter_ask_willowy_experience:
+    - text: "Aleena worked as a Python Developer at Willowy Solutions Pvt. Ltd. from March 2024 to August 2024. She contributed to two web applications and one website analysis project."
+
+  utter_ask_rgc_experience:
+    - text: "Aleena worked as a Junior AI Developer at RGC Dynamics from February 2022 to August 2023. During this role, she contributed to a Rasa-based chatbot creation project, a recommendation system project, privacy and security-related work, and QA testing activities."
+
+  utter_ask_techolas_experience:
+    - text: "Aleena worked as a Data Scientist Trainee at Techolas Technology from January 2021 to January 2022. She completed projects including Fruits and Vegetables Defects Detection and Animal Extinction Prediction."
+
+  utter_ask_yuva_intern_experience:
+    - text: "Aleena completed a Business Analyst Internship through Yuva Intern by Henry Harvin from July 30, 2026 to August 27, 2026."
+
+  utter_ask_projects:
+    - text: "Aleena has worked on Customer Churn Analysis, Apple Defect Detection, Animal Extinction Prediction and other projects. Which project would you like to explore?"
+
+  utter_ask_customer_churn:
+    - text: "Customer Churn Analysis is a Power BI project. It focuses on analysing customer churn patterns and presenting insights through interactive visualizations. Tools: Power BI."
+
+  utter_ask_apple_defect:
+    - text: "Apple Defect Detection is a Python-based computer vision project. Its objective is to identify defects in apple images using image analysis and machine learning techniques. Tools: Python and computer vision."
+
+  utter_ask_animal_extinction:
+    - text: "Animal Extinction Prediction is a Python-based mini project. It explores factors associated with animal extinction and uses predictive analysis to study extinction risks."
+
+  utter_ask_call_centre:
+    - text: "Call Centre Trends is a Power BI dashboard project. It presents call centre data through visualizations to help understand operational trends and performance."
+
+  utter_ask_diversity_inclusion:
+    - text: "Diversity and Inclusion is a Power BI dashboard project. It explores workforce diversity and inclusion-related information through data visualization."
+
+  utter_ask_portfolio:
+    - text: "Aleena's Personal Portfolio Website is a full-stack development project built using PHP and Laravel. It showcases her profile, education, experience, skills, certifications and projects."
+
+  utter_ask_chatbot_details:
+    - text: "The Rasa-Based AI Chatbot is an AI-powered portfolio assistant developed using Python, Rasa and Natural Language Processing. It connects to Aleena's Laravel portfolio through a REST API and answers visitors' questions about her profile, skills, education, experience and projects."
+
+  utter_ask_contact:
+    - text: "You can contact Aleena at aleenakv8@gmail.com. You can also connect with her on LinkedIn: linkedin.com/in/aleena-kv/ or GitHub: github.com/aleenakv8."
+
+  utter_ask_email:
+    - text: "You can email Aleena at aleenakv8@gmail.com."
+
+  utter_ask_linkedin:
+    - text: "Connect with Aleena on LinkedIn: https://www.linkedin.com/in/aleena-kv/"
+
+  utter_ask_github:
+    - text: "Explore Aleena's projects and code on GitHub: https://github.com/aleenakv8"
+
+  utter_ask_resume:
+    - text: "You can view and download Aleena's resume using the View My Resume button on her portfolio homepage."
+
+  utter_bot_challenge:
+    - text: "I'm Aleena's portfolio assistant, powered by Rasa."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

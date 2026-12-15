@@ -1,0 +1,143 @@
+﻿
+version: "3.1"
+
+rules:
+- rule: Greet the visitor
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: Say goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- rule: Answer name questions
+  steps:
+    - intent: ask_name
+    - action: utter_ask_name
+
+- rule: Answer education questions
+  steps:
+    - intent: ask_education
+    - action: utter_ask_education
+
+- rule: Answer skills questions
+  steps:
+    - intent: ask_skills
+    - action: utter_ask_skills
+
+- rule: Answer programming language questions
+  steps:
+    - intent: ask_programming_languages
+    - action: utter_ask_programming_languages
+
+- rule: Answer data analytics tool questions
+  steps:
+    - intent: ask_data_analytics_tools
+    - action: utter_ask_data_analytics_tools
+
+- rule: Answer machine learning questions
+  steps:
+    - intent: ask_machine_learning
+    - action: utter_ask_machine_learning
+
+- rule: Answer web development questions
+  steps:
+    - intent: ask_web_development
+    - action: utter_ask_web_development
+
+- rule: Answer experience questions
+  steps:
+    - intent: ask_experience
+    - action: utter_ask_experience
+
+- rule: Answer Willowy Solutions experience
+  steps:
+    - intent: ask_willowy_experience
+    - action: utter_ask_willowy_experience
+
+- rule: Answer RGC Dynamics experience
+  steps:
+    - intent: ask_rgc_experience
+    - action: utter_ask_rgc_experience
+
+- rule: Answer Techolas Technology experience
+  steps:
+    - intent: ask_techolas_experience
+    - action: utter_ask_techolas_experience
+
+- rule: Answer Yuva Intern experience
+  steps:
+    - intent: ask_yuva_intern_experience
+    - action: utter_ask_yuva_intern_experience
+
+- rule: Answer project questions
+  steps:
+    - intent: ask_projects
+    - action: utter_ask_projects
+
+- rule: Answer customer churn questions
+  steps:
+    - intent: ask_customer_churn
+    - action: utter_ask_customer_churn
+
+- rule: Answer apple defect questions
+  steps:
+    - intent: ask_apple_defect
+    - action: utter_ask_apple_defect
+
+- rule: Answer animal extinction questions
+  steps:
+    - intent: ask_animal_extinction
+    - action: utter_ask_animal_extinction
+
+- rule: Answer call centre questions
+  steps:
+    - intent: ask_call_centre
+    - action: utter_ask_call_centre
+
+- rule: Answer diversity and inclusion questions
+  steps:
+    - intent: ask_diversity_inclusion
+    - action: utter_ask_diversity_inclusion
+
+- rule: Answer portfolio website questions
+  steps:
+    - intent: ask_portfolio
+    - action: utter_ask_portfolio
+
+- rule: Answer chatbot questions
+  steps:
+    - intent: ask_chatbot_details
+    - action: utter_ask_chatbot_details
+
+- rule: Answer contact questions
+  steps:
+    - intent: ask_contact
+    - action: utter_ask_contact
+
+- rule: Answer email questions
+  steps:
+    - intent: ask_email
+    - action: utter_ask_email
+
+- rule: Answer LinkedIn questions
+  steps:
+    - intent: ask_linkedin
+    - action: utter_ask_linkedin
+
+- rule: Answer GitHub questions
+  steps:
+    - intent: ask_github
+    - action: utter_ask_github
+
+- rule: Answer resume questions
+  steps:
+    - intent: ask_resume
+    - action: utter_ask_resume
+
+- rule: Identify the chatbot
+  steps:
+    - intent: bot_challenge
+    - action: utter_bot_challenge

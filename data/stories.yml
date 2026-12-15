@@ -1,0 +1,45 @@
+
+version: "3.1"
+
+stories:
+- story: visitor asks about Aleena
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: ask_name
+    - action: utter_ask_name
+
+- story: visitor asks about education
+  steps:
+    - intent: ask_education
+    - action: utter_ask_education
+
+- story: visitor asks about skills
+  steps:
+    - intent: ask_skills
+    - action: utter_ask_skills
+
+- story: visitor asks about experience
+  steps:
+    - intent: ask_experience
+    - action: utter_ask_experience
+
+- story: visitor asks about projects
+  steps:
+    - intent: ask_projects
+    - action: utter_ask_projects
+
+- story: visitor asks for contact details
+  steps:
+    - intent: ask_contact
+    - action: utter_ask_contact
+
+- story: visitor asks for resume
+  steps:
+    - intent: ask_resume
+    - action: utter_ask_resume
+
+- story: visitor says goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye

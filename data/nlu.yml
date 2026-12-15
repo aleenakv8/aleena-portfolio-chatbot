@@ -1,0 +1,215 @@
+﻿
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good afternoon
+    - good evening
+    - hi there
+    - hello there
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - have a nice day
+    - thanks, bye
+
+- intent: ask_name
+  examples: |
+    - who is Aleena?
+    - tell me about Aleena
+    - what is her name?
+    - introduce yourself
+    - who am I viewing the portfolio of?
+    - tell me about the portfolio owner
+
+- intent: ask_education
+  examples: |
+    - what is her educational qualification?
+    - where did she study?
+    - what degree does Aleena have?
+    - tell me about her education
+    - what did she study?
+    - where did she complete her BCA?
+
+- intent: ask_skills
+  examples: |
+    - what are her skills?
+    - what technical skills does she have?
+    - does she know Excel?
+    - does she know Power BI?
+    - can she work with SQL?
+    - what programming languages does she know?
+    - tell me about her technical skills
+
+- intent: ask_programming_languages
+  examples: |
+    - Programming Languages
+    - what programming languages does she know?
+    - tell me about her Python skills
+
+- intent: ask_data_analytics_tools
+  examples: |
+    - Data Analytics Tools
+    - what analytics tools does she use?
+    - tell me about her Excel and Power BI skills
+
+- intent: ask_machine_learning
+  examples: |
+    - Machine Learning and AI
+    - what does she know about machine learning?
+    - tell me about her AI skills
+
+- intent: ask_web_development
+  examples: |
+    - Web Development
+    - what web development technologies does she know?
+    - tell me about her Laravel skills
+
+- intent: ask_experience
+  examples: |
+    - does she have work experience?
+    - where has she worked?
+    - tell me about her professional experience
+    - what companies has she worked for?
+    - does she have internship experience?
+    - tell me about her previous jobs
+
+- intent: ask_willowy_experience
+  examples: |
+    - Python Developer - Willowy Solutions
+    - tell me about her work at Willowy Solutions
+    - what did she do at Willowy Solutions?
+    - explain her Python Developer experience
+
+- intent: ask_rgc_experience
+  examples: |
+    - Junior AI Developer - RGC Dynamics
+    - tell me about her work at RGC Dynamics
+    - what did she do at RGC Dynamics?
+    - explain her AI Developer experience
+
+- intent: ask_techolas_experience
+  examples: |
+    - Data Scientist Trainee - Techolas Technology
+    - tell me about her training at Techolas
+    - what did she do at Techolas Technology?
+    - explain her Data Scientist experience
+
+- intent: ask_yuva_intern_experience
+  examples: |
+    - Business Analyst Intern - Yuva Intern
+    - tell me about her internship at Yuva Intern
+    - what did she do as a Business Analyst Intern?
+    - explain her Business Analyst internship
+
+- intent: ask_projects
+  examples: |
+    - what projects has she completed?
+    - show me her projects
+    - tell me about her portfolio projects
+    - has she built any Power BI dashboards?
+    - what are her data analytics projects?
+    - tell me about her AI projects
+
+- intent: ask_customer_churn
+  examples: |
+    - tell me about customer churn analysis
+    - explain the customer churn project
+    - what is the customer churn project?
+    - how did she analyse customer churn?
+    - tell me about her churn dashboard
+
+- intent: ask_apple_defect
+  examples: |
+    - tell me about apple defect detection
+    - explain the apple defect project
+    - how does her apple detection project work?
+    - what is the purpose of apple defect detection?
+
+- intent: ask_animal_extinction
+  examples: |
+    - tell me about animal extinction prediction
+    - explain her animal extinction project
+    - what is the animal extinction project?
+    - how does she predict animal extinction?
+
+- intent: ask_call_centre
+  examples: |
+    - explain the call centre dashboard
+    - tell me about call centre trends
+    - what does her call centre dashboard show?
+    - describe the call centre project
+
+- intent: ask_diversity_inclusion
+  examples: |
+    - tell me about the diversity and inclusion dashboard
+    - explain her diversity project
+    - what does the diversity dashboard show?
+    - describe her inclusion dashboard
+
+- intent: ask_portfolio
+  examples: |
+    - tell me about her portfolio website
+    - how did she build her portfolio?
+    - what technologies did she use for the website?
+    - explain her Laravel project
+
+- intent: ask_chatbot_details
+  examples: |
+    - tell me about her AI chatbot
+    - explain the Rasa chatbot project
+    - how did she build the chatbot?
+    - what technology does her chatbot use?
+    - how does the portfolio chatbot work?
+
+- intent: ask_contact
+  examples: |
+    - how can I contact Aleena?
+    - what is her email address?
+    - how can I connect with her?
+    - does she have a LinkedIn profile?
+    - share her GitHub profile
+    - how do I reach her?
+
+- intent: ask_email
+  examples: |
+    - Email Aleena
+    - what is her email?
+    - share her email address
+
+- intent: ask_linkedin
+  examples: |
+    - LinkedIn Profile
+    - show me her LinkedIn
+    - share her LinkedIn profile
+    - how can I connect with her on LinkedIn?
+
+- intent: ask_github
+  examples: |
+    - GitHub Profile
+    - show me her GitHub
+    - share her GitHub profile
+    - where can I see her code?
+
+- intent: ask_resume
+  examples: |
+    - can I see her resume?
+    - where can I download her CV?
+    - show me her resume
+    - can I download her CV?
+    - I want to view her resume
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - who am I chatting with?
+    - are you Aleena?
