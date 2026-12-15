@@ -1,4 +1,3 @@
-# aleena-portfolio-chatbot
 # Rasa-Based AI Portfolio Chatbot
 
 An AI-powered conversational chatbot built using **Rasa and Python** to answer questions about my portfolio, skills, education, projects, and experience.
