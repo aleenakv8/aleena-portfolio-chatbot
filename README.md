@@ -1,10 +1,12 @@
 # Rasa-Based AI Portfolio Chatbot
 
-An AI-powered conversational chatbot built using **Rasa and Python** to answer questions about my portfolio, skills, education, projects, and experience.
+An AI-powered conversational chatbot developed using **Rasa, Python, and Natural Language Processing (NLP)** to answer visitors' questions about my portfolio, skills, education, projects, and professional experience.
 
 ## Project Overview
 
 This project demonstrates the development of an AI-powered portfolio assistant that helps visitors explore my professional background through natural language conversations.
+
+The chatbot identifies user intents and provides relevant responses based on predefined portfolio information.
 
 ## Technologies Used
 
@@ -32,13 +34,14 @@ python -m venv .venv
 For Windows PowerShell:
 
 ```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .venv\Scripts\Activate.ps1
 ```
 
 ### 4. Install dependencies
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ### 5. Train the Rasa model
@@ -55,18 +58,27 @@ rasa shell
 
 ## Key Features
 
-- Answers questions about my portfolio.
-- Provides information about my skills and education.
-- Explains my projects and experience.
-- Supports conversational interactions.
+- Answers questions about my professional portfolio.
+- Provides information about my skills and educational background.
+- Explains my projects and professional experience.
+- Recognizes user intents through natural language understanding.
+- Supports interactive conversational experiences.
 
 ## Project Status
 
-Under Development
+**Core Chatbot Development: Completed**
+
+- Rasa chatbot setup and configuration completed.
+- NLU training data and conversation responses configured.
+- Rasa model successfully trained.
+- Local chatbot conversations tested successfully.
+- Source code published on GitHub.
+
+**Current Status:** The chatbot is functional in the local Rasa environment.
 
 ## Author
 
-Aleena K V
+**Aleena K V**
 
 **GitHub:** [aleenakv8](https://github.com/aleenakv8)
 
